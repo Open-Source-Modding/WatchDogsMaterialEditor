@@ -43,6 +43,18 @@ If `-o` is omitted, the output path is derived from the input (`.material.bin`
 - v5 (2013 beta builds) — big-endian (auto-detected)
 - v15 (WDL/leak) — little-endian
 
+## Files you supply yourself
+
+Neither the game's data nor Ubisoft's tool data ships in this repo:
+
+| File | Where it comes from |
+|------|---------------------|
+| `materialNames.txt` | the `res/` folder of the official `ConvertMaterials.exe` |
+| `materialdescriptors/*.xml` | `engine\shaders\materialdescriptors\` in your own unpacked `shadersobj.fat` (use `Gibbed.Disrupt`) |
+| `*.material.bin` | exported from the game, or from a mod archive you are editing |
+
+Without `materialNames.txt` the converter still runs; parameter names fall back to `?0xHASH`.
+
 ### Editing a material
 
 1. `python3 material_xml.py to-xml material.material.bin -o material.xml`

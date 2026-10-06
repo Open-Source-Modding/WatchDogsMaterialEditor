@@ -1,2 +1,7 @@
 __pycache__/
 *.pyc
+
+# Game and tool data: supply your own, not published here
+/materialdescriptors/
+/materialNames.txt
+/*.material.bin
